@@ -63,6 +63,14 @@
 
 </div>
 
+## 📈 Metrics
+
+<div align="center">
+
+<img src="./metrics.svg" alt="GitHub Metrics" width="100%" />
+
+</div>
+
 ## 🤝 Connect With Me
 
 <div align="center">
